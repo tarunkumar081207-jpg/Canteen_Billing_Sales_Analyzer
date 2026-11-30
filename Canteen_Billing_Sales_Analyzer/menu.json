@@ -1,0 +1,37 @@
+[
+  {
+    "name": "Tea",
+    "category": "Beverage",
+    "price": 10
+  },
+  {
+    "name": "Coffee",
+    "category": "Beverage",
+    "price": 20
+  },
+  {
+    "name": "Sandwich",
+    "category": "Snack",
+    "price": 40
+  },
+  {
+    "name": "Burger",
+    "category": "Fast Food",
+    "price": 50
+  },
+  {
+    "name": "Pizza",
+    "category": "Fast Food",
+    "price": 80
+  },
+  {
+    "name": "Samosa",
+    "category": "Snack",
+    "price": 15
+  },
+  {
+    "name": "Juice",
+    "category": "Beverage",
+    "price": 30
+  }
+]
