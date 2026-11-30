@@ -1,0 +1,9 @@
+CANTEEN SALES INSIGHTS
+Total revenue: ₹9835.00
+Average sale line value: ₹97.38
+Standard deviation: ₹84.43
+Best-selling item: Sandwich
+Peak sales hour: 14:00
+Total records analyzed: 101
+
+Charts created: daily_revenue.png, category_sales.png, peak_hours.png
